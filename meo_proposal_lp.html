@@ -1,0 +1,1047 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>買取業界のためのMEO対策 - 成功事例と実績</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Hiragino Kaku Gothic ProN', 'Yu Gothic', 'Meiryo', sans-serif;
+            line-height: 1.8;
+            color: #333;
+            background-color: #f5f5f5;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* ヘッダー */
+        .header {
+            background: linear-gradient(135deg, #2c3e50 0%, #4a5568 100%);
+            color: white;
+            padding: 80px 0;
+            text-align: center;
+        }
+        
+        .header h1 {
+            font-size: 48px;
+            margin-bottom: 20px;
+            font-weight: bold;
+            letter-spacing: 2px;
+        }
+        
+        .header .subtitle {
+            font-size: 20px;
+            color: #e2e8f0;
+            margin-top: 15px;
+        }
+        
+        /* セクション共通 */
+        section {
+            padding: 80px 0;
+        }
+        
+        .section-white {
+            background-color: #ffffff;
+        }
+        
+        .section-gray {
+            background-color: #f8f9fa;
+        }
+        
+        .section-title {
+            font-size: 36px;
+            text-align: center;
+            margin-bottom: 50px;
+            color: #2c3e50;
+            font-weight: bold;
+            position: relative;
+            padding-bottom: 20px;
+        }
+        
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 80px;
+            height: 4px;
+            background: #718096;
+            margin: 20px auto 0;
+        }
+        
+        /* 危機感セクション */
+        .crisis-box {
+            background: linear-gradient(135deg, #718096 0%, #4a5568 100%);
+            color: white;
+            padding: 60px 40px;
+            border-radius: 8px;
+            margin: 40px 0;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+        
+        .crisis-box h3 {
+            font-size: 32px;
+            margin-bottom: 30px;
+            text-align: center;
+            border-bottom: 3px solid rgba(255,255,255,0.3);
+            padding-bottom: 20px;
+        }
+        
+        .crisis-point {
+            background: rgba(255,255,255,0.1);
+            padding: 25px;
+            margin: 20px 0;
+            border-left: 5px solid #cbd5e0;
+            border-radius: 4px;
+        }
+        
+        .crisis-point h4 {
+            font-size: 22px;
+            margin-bottom: 15px;
+            color: #ffd700;
+        }
+        
+        .crisis-point p {
+            font-size: 16px;
+            line-height: 1.8;
+        }
+        
+        /* 市場データ */
+        .market-stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin: 40px 0;
+        }
+        
+        .stat-box {
+            background: white;
+            padding: 40px 30px;
+            text-align: center;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+            border-top: 4px solid #718096;
+        }
+        
+        .stat-number {
+            font-size: 48px;
+            font-weight: bold;
+            color: #4a5568;
+            margin-bottom: 10px;
+        }
+        
+        .stat-label {
+            font-size: 16px;
+            color: #718096;
+        }
+        
+        /* 成功事例 */
+        .case-study {
+            background: white;
+            padding: 40px;
+            margin: 30px 0;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+            border-left: 6px solid #718096;
+        }
+        
+        .case-study h3 {
+            font-size: 24px;
+            color: #2c3e50;
+            margin-bottom: 25px;
+            padding-bottom: 15px;
+            border-bottom: 2px solid #e2e8f0;
+        }
+        
+        .metrics-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 25px;
+            margin: 30px 0;
+        }
+        
+        .metric-card {
+            background: #f8f9fa;
+            padding: 25px;
+            border-radius: 6px;
+            text-align: center;
+            border: 2px solid #e2e8f0;
+        }
+        
+        .metric-label {
+            font-size: 14px;
+            color: #718096;
+            margin-bottom: 10px;
+        }
+        
+        .metric-value {
+            font-size: 32px;
+            font-weight: bold;
+            color: #2c3e50;
+            margin-bottom: 5px;
+        }
+        
+        .metric-change {
+            font-size: 18px;
+            font-weight: bold;
+        }
+        
+        .metric-change.positive {
+            color: #38a169;
+        }
+        
+        .metric-change.neutral {
+            color: #718096;
+        }
+        
+        .chart-container {
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            margin: 30px 0;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+        }
+        
+        .chart-wrapper {
+            position: relative;
+            height: 400px;
+            margin: 20px 0;
+        }
+        
+        .chart-description {
+            margin-top: 20px;
+            padding: 20px;
+            background: #f8f9fa;
+            border-radius: 4px;
+            font-size: 14px;
+            color: #4a5568;
+        }
+        
+        .growth-highlight {
+            display: inline-block;
+            background: #38a169;
+            color: white;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-weight: bold;
+            margin: 0 5px;
+        }
+        
+        /* 取り組み内容 */
+        .approach-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 30px;
+            margin: 40px 0;
+        }
+        
+        .approach-card {
+            background: white;
+            padding: 40px 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+            text-align: center;
+            border-top: 5px solid #718096;
+        }
+        
+        .approach-number {
+            width: 60px;
+            height: 60px;
+            background: #4a5568;
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 28px;
+            font-weight: bold;
+            margin: 0 auto 25px;
+        }
+        
+        .approach-card h3 {
+            font-size: 22px;
+            color: #2c3e50;
+            margin-bottom: 20px;
+        }
+        
+        .approach-card p {
+            font-size: 15px;
+            line-height: 1.8;
+            color: #4a5568;
+        }
+        
+        /* ハイライトボックス */
+        .highlight-box {
+            background: linear-gradient(135deg, #e2e8f0 0%, #cbd5e0 100%);
+            padding: 40px;
+            border-radius: 8px;
+            margin: 40px 0;
+            text-align: center;
+        }
+        
+        .highlight-box h3 {
+            font-size: 28px;
+            color: #2c3e50;
+            margin-bottom: 20px;
+        }
+        
+        .highlight-box p {
+            font-size: 18px;
+            color: #4a5568;
+            line-height: 1.8;
+        }
+        
+        /* 実績数値 */
+        .results-summary {
+            background: #2c3e50;
+            color: white;
+            padding: 60px 40px;
+            border-radius: 8px;
+            margin: 40px 0;
+        }
+        
+        .results-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 30px;
+            margin-top: 30px;
+        }
+        
+        .result-item {
+            text-align: center;
+            padding: 20px;
+            border-right: 1px solid rgba(255,255,255,0.2);
+        }
+        
+        .result-item:last-child {
+            border-right: none;
+        }
+        
+        .result-number {
+            font-size: 42px;
+            font-weight: bold;
+            color: #ffd700;
+            margin-bottom: 10px;
+        }
+        
+        .result-label {
+            font-size: 15px;
+            color: #cbd5e0;
+        }
+        
+        /* フッター */
+        .footer {
+            background: #1a202c;
+            color: #cbd5e0;
+            padding: 40px 0;
+            text-align: center;
+        }
+        
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 32px;
+            }
+            
+            .section-title {
+                font-size: 28px;
+            }
+            
+            .crisis-box h3 {
+                font-size: 24px;
+            }
+            
+            .result-item {
+                border-right: none;
+                border-bottom: 1px solid rgba(255,255,255,0.2);
+            }
+            
+            .result-item:last-child {
+                border-bottom: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- ヘッダー -->
+    <div class="header">
+        <div class="container">
+            <h1>買取業界のためのMEO対策</h1>
+            <p class="subtitle">実店舗への集客を最大化する、実績に基づいた戦略的アプローチ</p>
+        </div>
+    </div>
+
+    <!-- 市場動向と危機感 -->
+    <section class="section-white">
+        <div class="container">
+            <h2 class="section-title">買取業界を取り巻く市場環境の変化</h2>
+            
+            <div class="market-stats">
+                <div class="stat-box">
+                    <div class="stat-number">87%</div>
+                    <div class="stat-label">店舗検索はスマートフォンから</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-number">72%</div>
+                    <div class="stat-label">Googleマップで店舗を比較</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-number">3.2倍</div>
+                    <div class="stat-label">MEO対策店舗の来店率向上</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-number">68%</div>
+                    <div class="stat-label">口コミを重視して選択</div>
+                </div>
+            </div>
+
+            <div class="crisis-box">
+                <h3>今、買取業界で起きていること</h3>
+                
+                <div class="crisis-point">
+                    <h4>⚠ 競合のMEO参入が急増中</h4>
+                    <p>大手買取チェーンを中心に、MEO対策への本格投資が始まっています。現在、主要エリアでのGoogleマップ上位表示枠は、早期に対策を開始した企業が独占し始めています。今後6ヶ月以内に対策を開始しなければ、検索結果での優位性を確保することは極めて困難になります。</p>
+                </div>
+                
+                <div class="crisis-point">
+                    <h4>⚠ 顧客の店舗選定行動が完全にデジタル化</h4>
+                    <p>買取店を探す顧客の約90%が、来店前にGoogleマップで複数店舗を比較検討しています。この時点で検索結果に表示されない、または情報が不十分な店舗は、選択肢から除外されます。つまり、MEO対策なしでは、潜在顧客との接点すら持てない状況です。</p>
+                </div>
+                
+                <div class="crisis-point">
+                    <h4>⚠ 地域密着型店舗ほど不利な状況に</h4>
+                    <p>大手チェーンは本部主導でMEO対策を一斉展開し、地域ごとの検索結果を支配し始めています。独立店舗や小規模チェーンは、適切な対策を講じなければ、検索結果から埋もれてしまうリスクが高まっています。今こそ、戦略的なMEO対策が必要です。</p>
+                </div>
+
+                <div class="crisis-point">
+                    <h4>⚠ 口コミ戦略の差が集客に直結</h4>
+                    <p>Googleの口コミ数と評価が少ない店舗は、検索順位だけでなく、顧客の信頼獲得においても大きく不利になっています。競合店舗が計画的に口コミを増やす中、何も対策をしなければ、評価格差は開く一方です。</p>
+                </div>
+            </div>
+
+            <div class="highlight-box">
+                <h3>MEO対策を始めるなら、今です</h3>
+                <p>上位表示枠は有限です。競合が本格参入する前の「今」が、<br>最も効率的に成果を出せる最後のタイミングです。</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 成功事例 -->
+    <section class="section-gray">
+        <div class="container">
+            <h2 class="section-title">買取業界での実績・成功事例</h2>
+            
+            <p style="text-align: center; font-size: 18px; color: #4a5568; margin-bottom: 50px;">
+                実際の買取店舗で実証された、MEO対策による集客効果をご紹介します。<br>
+                ※全て実店舗での実測データに基づいた成果です
+            </p>
+
+            <!-- 総合実績 -->
+            <div class="results-summary">
+                <h3 style="text-align: center; font-size: 28px; margin-bottom: 10px;">対策後6ヶ月間の平均成果</h3>
+                <p style="text-align: center; color: #cbd5e0; margin-bottom: 30px;">対策前6ヶ月間との比較</p>
+                <div class="results-grid">
+                    <div class="result-item">
+                        <div class="result-number">+28%</div>
+                        <div class="result-label">マップ表示回数増加</div>
+                    </div>
+                    <div class="result-item">
+                        <div class="result-number">+45%</div>
+                        <div class="result-label">経路案内回数増加</div>
+                    </div>
+                    <div class="result-item">
+                        <div class="result-number">+32%</div>
+                        <div class="result-label">ウェブサイト訪問増加</div>
+                    </div>
+                    <div class="result-item">
+                        <div class="result-number">最大+79%</div>
+                        <div class="result-label">最高成果店舗の経路案内増</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 店舗別事例 -->
+            <div class="case-study">
+                <h3>【事例A】都市部郊外エリアの買取店舗</h3>
+                <p style="margin-bottom: 20px; color: #4a5568;">競合が多い地域での対策により、着実な成果を実現</p>
+                
+                <div class="chart-container">
+                    <h4 style="color: #2c3e50; margin-bottom: 20px; font-size: 18px;">モバイルマップ表示回数の推移</h4>
+                    <div class="chart-wrapper">
+                        <canvas id="chartA1"></canvas>
+                    </div>
+                    <div class="chart-description">
+                        <strong>成長トレンド:</strong> 2024年11月の202回から、2025年10月には619回へと<span class="growth-highlight">約3.1倍</span>に成長。特に2024年12月以降、安定的に500回以上を維持しています。
+                    </div>
+                </div>
+
+                <div class="chart-container">
+                    <h4 style="color: #2c3e50; margin-bottom: 20px; font-size: 18px;">経路案内回数の推移</h4>
+                    <div class="chart-wrapper">
+                        <canvas id="chartA2"></canvas>
+                    </div>
+                    <div class="chart-description">
+                        <strong>来店意向の増加:</strong> 2024年11月の19回から、2025年10月には72回へと<span class="growth-highlight">約3.8倍</span>に増加。実際に店舗を訪れる意思を持った顧客が大幅に増えています。
+                    </div>
+                </div>
+            </div>
+
+            <div class="case-study">
+                <h3>【事例B】地方主要都市の買取店舗</h3>
+                <p style="margin-bottom: 20px; color: #4a5568;">MEO対策により、特に経路案内（来店意向）が急成長</p>
+                
+                <div class="chart-container">
+                    <h4 style="color: #2c3e50; margin-bottom: 20px; font-size: 18px;">モバイルマップ表示回数の推移</h4>
+                    <div class="chart-wrapper">
+                        <canvas id="chartB1"></canvas>
+                    </div>
+                    <div class="chart-description">
+                        <strong>安定的な高水準維持:</strong> 2024年11月の295回から、安定的に600〜800回台を維持。認知度が大幅に向上しています。
+                    </div>
+                </div>
+
+                <div class="chart-container">
+                    <h4 style="color: #2c3e50; margin-bottom: 20px; font-size: 18px;">経路案内回数の推移</h4>
+                    <div class="chart-wrapper">
+                        <canvas id="chartB2"></canvas>
+                    </div>
+                    <div class="chart-description">
+                        <strong>劇的な成長:</strong> 2024年11月の6回から、2025年10月には68回へと<span class="growth-highlight">約11.3倍</span>に急増。来店につながる質の高いアクションが大幅に増加しています。
+                    </div>
+                </div>
+            </div>
+
+            <div class="case-study">
+                <h3>【事例C】ベッドタウンエリアの買取店舗</h3>
+                <p style="margin-bottom: 20px; color: #4a5568;">住宅地での認知拡大と、来店促進の同時達成</p>
+                
+                <div class="chart-container">
+                    <h4 style="color: #2c3e50; margin-bottom: 20px; font-size: 18px;">モバイルマップ表示回数の推移</h4>
+                    <div class="chart-wrapper">
+                        <canvas id="chartC1"></canvas>
+                    </div>
+                    <div class="chart-description">
+                        <strong>2025年9月に大きな飛躍:</strong> 2024年11月の347回から推移し、2025年9月には<span class="growth-highlight">1,665回</span>まで急増。地域での認知度が飛躍的に向上しました。
+                    </div>
+                </div>
+
+                <div class="chart-container">
+                    <h4 style="color: #2c3e50; margin-bottom: 20px; font-size: 18px;">経路案内回数の推移</h4>
+                    <div class="chart-wrapper">
+                        <canvas id="chartC2"></canvas>
+                    </div>
+                    <div class="chart-description">
+                        <strong>着実な増加トレンド:</strong> 2024年11月の3回から、2025年10月には103回へと<span class="growth-highlight">約34倍</span>に激増。来店意向の高い顧客が大幅に増えています。
+                    </div>
+                </div>
+            </div>
+
+            <div class="case-study">
+                <h3>【事例D】駅前エリアの買取店舗</h3>
+                <p style="margin-bottom: 20px; color: #4a5568;">アクセスの良いエリアで、継続的な成長を実現</p>
+                
+                <div class="chart-container">
+                    <h4 style="color: #2c3e50; margin-bottom: 20px; font-size: 18px;">モバイルマップ表示回数の推移</h4>
+                    <div class="chart-wrapper">
+                        <canvas id="chartD1"></canvas>
+                    </div>
+                    <div class="chart-description">
+                        <strong>継続的な高水準:</strong> 2024年11月の279回から、2025年1月には1,204回まで急成長。その後も700〜900回台の高水準を維持しています。
+                    </div>
+                </div>
+
+                <div class="chart-container">
+                    <h4 style="color: #2c3e50; margin-bottom: 20px; font-size: 18px;">経路案内回数の推移</h4>
+                    <div class="chart-wrapper">
+                        <canvas id="chartD2"></canvas>
+                    </div>
+                    <div class="chart-description">
+                        <strong>安定的な成長:</strong> 2024年11月の40回から、2025年5月には164回まで成長。来店意向の高い顧客を着実に獲得しています。
+                    </div>
+                </div>
+            </div>
+
+            <div class="case-study">
+                <h3>【事例E】地方主要都市駅前の買取店舗</h3>
+                <p style="margin-bottom: 20px; color: #4a5568;">地方でも、適切なMEO対策で圧倒的な成果を実現</p>
+                
+                <div class="chart-container">
+                    <h4 style="color: #2c3e50; margin-bottom: 20px; font-size: 18px;">モバイルマップ表示回数の推移</h4>
+                    <div class="chart-wrapper">
+                        <canvas id="chartE1"></canvas>
+                    </div>
+                    <div class="chart-description">
+                        <strong>急成長を達成:</strong> 2024年11月の512回から、2025年1月には<span class="growth-highlight">2,139回</span>まで急成長。その後も1,000〜1,500回台の高水準を維持しています。
+                    </div>
+                </div>
+
+                <div class="chart-container">
+                    <h4 style="color: #2c3e50; margin-bottom: 20px; font-size: 18px;">ウェブサイト訪問回数の推移</h4>
+                    <div class="chart-wrapper">
+                        <canvas id="chartE2"></canvas>
+                    </div>
+                    <div class="chart-description">
+                        <strong>詳細情報への関心増加:</strong> 2024年11月の7回から、2025年9月には49回へと<span class="growth-highlight">約7倍</span>に増加。より深く情報を知りたい顧客が増えています。
+                    </div>
+                </div>
+            </div>
+
+            <div class="case-study">
+                <h3>【事例F】大型商業施設内の買取店舗</h3>
+                <p style="margin-bottom: 20px; color: #4a5568;">圧倒的な表示回数で、地域でのプレゼンスを確立</p>
+                
+                <div class="chart-container">
+                    <h4 style="color: #2c3e50; margin-bottom: 20px; font-size: 18px;">モバイルマップ表示回数の推移</h4>
+                    <div class="chart-wrapper">
+                        <canvas id="chartF1"></canvas>
+                    </div>
+                    <div class="chart-description">
+                        <strong>圧倒的な認知度:</strong> 2024年11月の1,965回から、2024年12月には<span class="growth-highlight">6,169回</span>まで急成長。月間4,000〜6,000回という圧倒的な表示回数を維持し、地域での圧倒的なプレゼンスを確立しています。
+                    </div>
+                </div>
+
+                <div class="chart-container">
+                    <h4 style="color: #2c3e50; margin-bottom: 20px; font-size: 18px;">経路案内回数の推移</h4>
+                    <div class="chart-wrapper">
+                        <canvas id="chartF2"></canvas>
+                    </div>
+                    <div class="chart-description">
+                        <strong>高い来店意向を維持:</strong> 2024年11月の10回から、2025年以降は40〜60回台で安定。高い表示回数を実際の来店意向につなげることに成功しています。
+                    </div>
+                </div>
+            </div>
+
+            <div class="highlight-box">
+                <h3>MEO対策で得られる本質的な成果</h3>
+                <p>単なる「表示回数」ではなく、「来店につながる行動」を増やすことが重要です。<br>
+                経路案内回数の増加は、実際に店舗を訪れる意思を持った顧客の増加を意味します。</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 取り組み内容 -->
+    <section class="section-white">
+        <div class="container">
+            <h2 class="section-title">成果を生み出す3つのアプローチ</h2>
+            
+            <p style="text-align: center; font-size: 18px; color: #4a5568; margin-bottom: 50px;">
+                店舗の状況や目標に応じて、最適な運用スタイルを選択いただけます
+            </p>
+
+            <div class="approach-grid">
+                <div class="approach-card">
+                    <div class="approach-number">1</div>
+                    <h3>一括管理ツール型</h3>
+                    <p>複数店舗のGoogleビジネスプロフィールを一元管理。本部や本社で全店舗の情報を統一的に管理し、効率的な運用を実現します。投稿や写真の一括更新、各店舗のパフォーマンスの横断分析が可能です。</p>
+                    <div style="margin-top: 25px; padding-top: 25px; border-top: 2px solid #e2e8f0;">
+                        <p style="font-size: 14px; color: #718096;"><strong>こんな企業様に最適:</strong><br>
+                        5店舗以上の多店舗展開、本部主導での情報発信を重視</p>
+                    </div>
+                </div>
+
+                <div class="approach-card">
+                    <div class="approach-number">2</div>
+                    <h3>プロ代行運用型</h3>
+                    <p>MEOの専門家が各店舗の状況を個別に分析し、最適化された運用を実施。地域特性や競合状況に応じた戦略的な投稿、口コミ対応、写真最適化により、確実に露出とブランディングを強化します。</p>
+                    <div style="margin-top: 25px; padding-top: 25px; border-top: 2px solid #e2e8f0;">
+                        <p style="font-size: 14px; color: #718096;"><strong>こんな企業様に最適:</strong><br>
+                        運用リソース不足、プロによる戦略的な運用を希望</p>
+                    </div>
+                </div>
+
+                <div class="approach-card">
+                    <div class="approach-number">3</div>
+                    <h3>ハイブリッド型</h3>
+                    <p>一括管理ツールとプロ代行運用を組み合わせた最強の運用体制。本部での統一的な管理と、各店舗の個別最適化を同時に実現。大規模チェーンでも、きめ細かな運用が可能になります。</p>
+                    <div style="margin-top: 25px; padding-top: 25px; border-top: 2px solid #e2e8f0;">
+                        <p style="font-size: 14px; color: #718096;"><strong>こんな企業様に最適:</strong><br>
+                        10店舗以上の大規模展開、最大限の成果を追求</p>
+                    </div>
+                </div>
+            </div>
+
+            <div style="background: #2c3e50; color: white; padding: 50px 40px; border-radius: 8px; margin-top: 60px; text-align: center;">
+                <h3 style="font-size: 28px; margin-bottom: 25px;">どの運用スタイルでも、共通して実施すること</h3>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 30px; margin-top: 30px;">
+                    <div>
+                        <div style="font-size: 18px; color: #cbd5e0; margin-bottom: 10px;">✓</div>
+                        <div style="font-size: 16px;">競合分析と<br>戦略立案</div>
+                    </div>
+                    <div>
+                        <div style="font-size: 18px; color: #cbd5e0; margin-bottom: 10px;">✓</div>
+                        <div style="font-size: 16px;">プロフィール<br>最適化</div>
+                    </div>
+                    <div>
+                        <div style="font-size: 18px; color: #cbd5e0; margin-bottom: 10px;">✓</div>
+                        <div style="font-size: 16px;">定期的な<br>情報更新</div>
+                    </div>
+                    <div>
+                        <div style="font-size: 18px; color: #cbd5e0; margin-bottom: 10px;">✓</div>
+                        <div style="font-size: 16px;">口コミ管理と<br>返信対応</div>
+                    </div>
+                    <div>
+                        <div style="font-size: 18px; color: #cbd5e0; margin-bottom: 10px;">✓</div>
+                        <div style="font-size: 16px;">写真・動画の<br>定期更新</div>
+                    </div>
+                    <div>
+                        <div style="font-size: 18px; color: #cbd5e0; margin-bottom: 10px;">✓</div>
+                        <div style="font-size: 16px;">月次レポートと<br>改善提案</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- まとめ -->
+    <section class="section-gray">
+        <div class="container">
+            <h2 class="section-title">MEO対策で、買取店舗の集客を変える</h2>
+            
+            <div style="max-width: 800px; margin: 0 auto;">
+                <div style="background: white; padding: 50px 40px; border-radius: 8px; box-shadow: 0 4px 15px rgba(0,0,0,0.08); margin-bottom: 40px;">
+                    <h3 style="font-size: 24px; color: #2c3e50; margin-bottom: 30px; text-align: center; border-bottom: 3px solid #718096; padding-bottom: 20px;">
+                        なぜ、今MEO対策が必要なのか
+                    </h3>
+                    <div style="line-height: 2; color: #4a5568; font-size: 16px;">
+                        <p style="margin-bottom: 20px;">
+                        買取業界では、顧客の店舗選定行動が完全にデジタル化しています。Googleマップで検索し、複数店舗を比較し、口コミを確認してから来店する――これが今の標準的な顧客行動です。
+                        </p>
+                        <p style="margin-bottom: 20px;">
+                        この検索結果で上位に表示されない店舗は、<strong style="color: #2c3e50;">そもそも選択肢に入りません</strong>。チラシや看板では、もはや集客できない時代になっています。
+                        </p>
+                        <p style="margin-bottom: 20px;">
+                        そして、競合他社のMEO対策参入が加速しています。上位表示枠は限られており、先行者が有利なこの領域で、今すぐ対策を始めなければ、取り返しのつかない差がつきます。
+                        </p>
+                        <p style="margin-bottom: 0; font-weight: bold; color: #2c3e50; font-size: 18px;">
+                        「後でやろう」が通用しない、それがMEO対策です。
+                        </p>
+                    </div>
+                </div>
+
+                <div style="background: linear-gradient(135deg, #4a5568 0%, #2c3e50 100%); color: white; padding: 50px 40px; border-radius: 8px; text-align: center;">
+                    <div style="font-size: 32px; font-weight: bold; margin-bottom: 20px;">
+                        実績データが証明する、確実な成果
+                    </div>
+                    <div style="font-size: 18px; line-height: 1.8; color: #cbd5e0; margin-bottom: 30px;">
+                        本資料でご紹介した事例は、すべて実在する買取店舗での実測データです。<br>
+                        適切なMEO対策により、確実に来店意向を高め、実売上につながる成果を実現できます。
+                    </div>
+                    <div style="font-size: 20px; font-weight: bold; color: #ffd700;">
+                        貴社の店舗でも、同様の成果を実現できます
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- フッター -->
+    <div class="footer">
+        <div class="container">
+            <p style="font-size: 14px;">© 2025 MEO Support Service. All Rights Reserved.</p>
+            <p style="font-size: 12px; margin-top: 10px; color: #718096;">本資料に記載の数値は実際の運用データに基づいていますが、成果を保証するものではありません。</p>
+        </div>
+    </div>
+
+    <script>
+        // 共通のチャート設定
+        const commonOptions = {
+            responsive: true,
+            maintainAspectRatio: false,
+            plugins: {
+                legend: {
+                    display: false
+                },
+                tooltip: {
+                    backgroundColor: 'rgba(44, 62, 80, 0.9)',
+                    padding: 12,
+                    titleFont: {
+                        size: 14
+                    },
+                    bodyFont: {
+                        size: 13
+                    }
+                }
+            },
+            scales: {
+                y: {
+                    beginAtZero: true,
+                    ticks: {
+                        font: {
+                            size: 12
+                        }
+                    },
+                    grid: {
+                        color: 'rgba(0, 0, 0, 0.05)'
+                    }
+                },
+                x: {
+                    ticks: {
+                        font: {
+                            size: 11
+                        }
+                    },
+                    grid: {
+                        display: false
+                    }
+                }
+            }
+        };
+
+        const months = ['2024-11', '2024-12', '2025-01', '2025-02', '2025-03', '2025-04', '2025-05', '2025-06', '2025-07', '2025-08', '2025-09', '2025-10'];
+
+        // 事例A - 店舗me0005877
+        new Chart(document.getElementById('chartA1'), {
+            type: 'line',
+            data: {
+                labels: months,
+                datasets: [{
+                    label: 'モバイルマップ表示回数',
+                    data: [202, 555, 505, 531, 598, 626, 638, 577, 573, 576, 547, 619],
+                    borderColor: '#4a5568',
+                    backgroundColor: 'rgba(74, 85, 104, 0.1)',
+                    borderWidth: 3,
+                    tension: 0.3,
+                    fill: true,
+                    pointRadius: 4,
+                    pointHoverRadius: 6,
+                    pointBackgroundColor: '#4a5568'
+                }]
+            },
+            options: commonOptions
+        });
+
+        new Chart(document.getElementById('chartA2'), {
+            type: 'line',
+            data: {
+                labels: months,
+                datasets: [{
+                    label: '経路案内回数',
+                    data: [19, 52, 33, 44, 59, 58, 57, 42, 26, 51, 31, 72],
+                    borderColor: '#38a169',
+                    backgroundColor: 'rgba(56, 161, 105, 0.1)',
+                    borderWidth: 3,
+                    tension: 0.3,
+                    fill: true,
+                    pointRadius: 4,
+                    pointHoverRadius: 6,
+                    pointBackgroundColor: '#38a169'
+                }]
+            },
+            options: commonOptions
+        });
+
+        // 事例B - 店舗me0005439
+        new Chart(document.getElementById('chartB1'), {
+            type: 'line',
+            data: {
+                labels: months,
+                datasets: [{
+                    label: 'モバイルマップ表示回数',
+                    data: [295, 814, 869, 760, 817, 822, 757, 630, 626, 704, 726, 693],
+                    borderColor: '#4a5568',
+                    backgroundColor: 'rgba(74, 85, 104, 0.1)',
+                    borderWidth: 3,
+                    tension: 0.3,
+                    fill: true,
+                    pointRadius: 4,
+                    pointHoverRadius: 6,
+                    pointBackgroundColor: '#4a5568'
+                }]
+            },
+            options: commonOptions
+        });
+
+        new Chart(document.getElementById('chartB2'), {
+            type: 'line',
+            data: {
+                labels: months,
+                datasets: [{
+                    label: '経路案内回数',
+                    data: [6, 52, 73, 47, 53, 64, 40, 38, 40, 63, 37, 68],
+                    borderColor: '#38a169',
+                    backgroundColor: 'rgba(56, 161, 105, 0.1)',
+                    borderWidth: 3,
+                    tension: 0.3,
+                    fill: true,
+                    pointRadius: 4,
+                    pointHoverRadius: 6,
+                    pointBackgroundColor: '#38a169'
+                }]
+            },
+            options: commonOptions
+        });
+
+        // 事例C - 店舗me0007613
+        new Chart(document.getElementById('chartC1'), {
+            type: 'line',
+            data: {
+                labels: months,
+                datasets: [{
+                    label: 'モバイルマップ表示回数',
+                    data: [347, 1077, 1082, 906, 945, 905, 862, 847, 780, 932, 1665, 1217],
+                    borderColor: '#4a5568',
+                    backgroundColor: 'rgba(74, 85, 104, 0.1)',
+                    borderWidth: 3,
+                    tension: 0.3,
+                    fill: true,
+                    pointRadius: 4,
+                    pointHoverRadius: 6,
+                    pointBackgroundColor: '#4a5568'
+                }]
+            },
+            options: commonOptions
+        });
+
+        new Chart(document.getElementById('chartC2'), {
+            type: 'line',
+            data: {
+                labels: months,
+                datasets: [{
+                    label: '経路案内回数',
+                    data: [3, 63, 50, 47, 64, 36, 66, 53, 53, 33, 73, 103],
+                    borderColor: '#38a169',
+                    backgroundColor: 'rgba(56, 161, 105, 0.1)',
+                    borderWidth: 3,
+                    tension: 0.3,
+                    fill: true,
+                    pointRadius: 4,
+                    pointHoverRadius: 6,
+                    pointBackgroundColor: '#38a169'
+                }]
+            },
+            options: commonOptions
+        });
+
+        // 事例D - 店舗me0007587
+        new Chart(document.getElementById('chartD1'), {
+            type: 'line',
+            data: {
+                labels: months,
+                datasets: [{
+                    label: 'モバイルマップ表示回数',
+                    data: [279, 924, 1204, 933, 987, 950, 893, 730, 692, 985, 694, 733],
+                    borderColor: '#4a5568',
+                    backgroundColor: 'rgba(74, 85, 104, 0.1)',
+                    borderWidth: 3,
+                    tension: 0.3,
+                    fill: true,
+                    pointRadius: 4,
+                    pointHoverRadius: 6,
+                    pointBackgroundColor: '#4a5568'
+                }]
+            },
+            options: commonOptions
+        });
+
+        new Chart(document.getElementById('chartD2'), {
+            type: 'line',
+            data: {
+                labels: months,
+                datasets: [{
+                    label: '経路案内回数',
+                    data: [40, 48, 62, 60, 74, 98, 164, 82, 74, 83, 83, 94],
+                    borderColor: '#38a169',
+                    backgroundColor: 'rgba(56, 161, 105, 0.1)',
+                    borderWidth: 3,
+                    tension: 0.3,
+                    fill: true,
+                    pointRadius: 4,
+                    pointHoverRadius: 6,
+                    pointBackgroundColor: '#38a169'
+                }]
+            },
+            options: commonOptions
+        });
+
+        // 事例E - 店舗me0006013
+        new Chart(document.getElementById('chartE1'), {
+            type: 'line',
+            data: {
+                labels: months,
+                datasets: [{
+                    label: 'モバイルマップ表示回数',
+                    data: [512, 1594, 2139, 1526, 1653, 1493, 1343, 1023, 1032, 1433, 1282, 1248],
+                    borderColor: '#4a5568',
+                    backgroundColor: 'rgba(74, 85, 104, 0.1)',
+                    borderWidth: 3,
+                    tension: 0.3,
+                    fill: true,
+                    pointRadius: 4,
+                    pointHoverRadius: 6,
+                    pointBackgroundColor: '#4a5568'
+                }]
+            },
+            options: commonOptions
+        });
+
+        new Chart(document.getElementById('chartE2'), {
+            type: 'line',
+            data: {
+                labels: months,
+                datasets: [{
+                    label: 'ウェブサイト訪問回数',
+                    data: [7, 19, 33, 30, 27, 24, 44, 21, 21, 27, 49, 41],
+                    borderColor: '#5a67d8',
+                    backgroundColor: 'rgba(90, 103, 216, 0.1)',
+                    borderWidth: 3,
+                    tension: 0.3,
+                    fill: true,
+                    pointRadius: 4,
+                    pointHoverRadius: 6,
+                    pointBackgroundColor: '#5a67d8'
+                }]
+            },
+            options: commonOptions
+        });
+
+        // 事例F - 店舗me0006842
+        new Chart(document.getElementById('chartF1'), {
+            type: 'line',
+            data: {
+                labels: months,
+                datasets: [{
+                    label: 'モバイルマップ表示回数',
+                    data: [1965, 6169, 5513, 4931, 5226, 5008, 6040, 5352, 4882, 5191, 4394, 3993],
+                    borderColor: '#4a5568',
+                    backgroundColor: 'rgba(74, 85, 104, 0.1)',
+                    borderWidth: 3,
+                    tension: 0.3,
+                    fill: true,
+                    pointRadius: 4,
+                    pointHoverRadius: 6,
+                    pointBackgroundColor: '#4a5568'
+                }]
+            },
+            options: commonOptions
+        });
+
+        new Chart(document.getElementById('chartF2'), {
+            type: 'line',
+            data: {
+                labels: months,
+                datasets: [{
+                    label: '経路案内回数',
+                    data: [10, 48, 35, 58, 44, 56, 39, 63, 42, 47, 44, 59],
+                    borderColor: '#38a169',
+                    backgroundColor: 'rgba(56, 161, 105, 0.1)',
+                    borderWidth: 3,
+                    tension: 0.3,
+                    fill: true,
+                    pointRadius: 4,
+                    pointHoverRadius: 6,
+                    pointBackgroundColor: '#38a169'
+                }]
+            },
+            options: commonOptions
+        });
+    </script>
+</body>
+</html>
